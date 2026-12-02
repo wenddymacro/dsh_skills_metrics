@@ -1,0 +1,6 @@
+# Mount this package's plugin: it exposes skills/ (55 MATLAB Agentic Toolkit skills) and
+# connects the local MATLAB MCP server as mcp__matlab__*. No path or config here:
+# index.js finds skills/ from its own module URL and looks the server up at run time.
+- insert:
+    - id: matlabagentic-skill
+      name: '@dsh-skills-metrics/matlabagentic'

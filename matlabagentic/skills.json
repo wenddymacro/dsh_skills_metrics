@@ -1,0 +1,116 @@
+{
+  "upstream": "https://github.com/matlab/matlab-agentic-toolkit",
+  "commit": "2e5675ecae109e41af8fb7b44927ca139a74c23f",
+  "groups": [
+    {
+      "group": "matlab-core",
+      "skills": [
+        "matlab-create-live-script",
+        "matlab-debug-code",
+        "matlab-install-products",
+        "matlab-list-products",
+        "matlab-read-documentation",
+        "matlab-review-code"
+      ]
+    },
+    {
+      "group": "matlab-app-building",
+      "skills": [
+        "matlab-apply-theme",
+        "matlab-build-app",
+        "matlab-build-chart"
+      ]
+    },
+    {
+      "group": "matlab-data-import-and-analysis",
+      "skills": [
+        "matlab-analyze-data",
+        "matlab-choose-big-data-solution",
+        "matlab-import-export-data",
+        "matlab-secure-credentials"
+      ]
+    },
+    {
+      "group": "matlab-external-language-interfaces",
+      "skills": [
+        "matlab-call-python",
+        "matlab-configure-java",
+        "matlab-upgrade-mex-ic"
+      ]
+    },
+    {
+      "group": "matlab-programming",
+      "skills": [
+        "matlab-validate-function-arguments"
+      ]
+    },
+    {
+      "group": "matlab-software-development",
+      "skills": [
+        "matlab-configure-toml-project",
+        "matlab-instrument-opentelemetry-tracing",
+        "matlab-modernize-code",
+        "matlab-optimize-memory",
+        "matlab-optimize-performance",
+        "matlab-package-toolbox",
+        "matlab-run-tests",
+        "matlab-use-package-manager",
+        "matlab-write-help",
+        "matlab-write-performance-tests",
+        "matlab-write-tests"
+      ]
+    },
+    {
+      "group": "computational-finance",
+      "skills": [
+        "matlab-access-datafeed",
+        "matlab-optimize-portfolio",
+        "matlab-price-instrument",
+        "matlab-specify-ssm",
+        "matlab-use-spreadsheet-link"
+      ]
+    },
+    {
+      "group": "ai-and-statistics",
+      "skills": [
+        "matlab-analyze-reliability",
+        "matlab-classify-tabular-data",
+        "matlab-deploy-embedded-ai",
+        "matlab-engineer-tabular-features",
+        "matlab-fit-curve",
+        "matlab-import-external-ai-model",
+        "matlab-interpret-machine-learning-model",
+        "matlab-train-network",
+        "matlab-use-experiment-manager",
+        "matlab-use-machine-learning-apps"
+      ]
+    },
+    {
+      "group": "math-and-optimization",
+      "skills": [
+        "matlab-solve-optimization",
+        "matlab-solve-pde",
+        "matlab-use-symbolic-math"
+      ]
+    },
+    {
+      "group": "parallel-computing",
+      "skills": [
+        "matlab-diagnose-parfor",
+        "matlab-discover-clusters",
+        "matlab-set-up-worker-state",
+        "matlab-setup-gpu",
+        "matlab-use-thread-pool"
+      ]
+    },
+    {
+      "group": "reporting-and-database-access",
+      "skills": [
+        "matlab-connect-databricks",
+        "matlab-generate-report",
+        "matlab-use-database",
+        "matlab-use-duckdb"
+      ]
+    }
+  ]
+}
