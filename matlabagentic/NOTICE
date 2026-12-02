@@ -1,0 +1,10 @@
+matlabagentic
+Copyright (c) 2026 Wenli Xu
+
+This plugin packages 55 skills from the MATLAB Agentic Toolkit by The MathWorks, Inc.
+(https://github.com/matlab/matlab-agentic-toolkit, commit 2e5675e), Copyright 2026
+The MathWorks, Inc., All rights reserved, redistributed under the licence in
+UPSTREAM-LICENSE.md. Each skill's manifest.yaml keeps its MathWorks copyright line.
+The compiled MATLAB files (*.p) under skills/ are redistributed unmodified.
+
+MATLAB and Simulink are registered trademarks of The MathWorks, Inc.

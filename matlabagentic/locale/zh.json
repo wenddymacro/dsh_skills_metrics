@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MATLAB Agentic Toolkit",
+    "description": "MathWorks MATLAB Agentic Toolkit 的 55 个 skill：MATLAB 本体六组（核心、App、数据导入与分析、外部语言接口、编程、软件开发），以及计算金融、AI 与统计、数学与优化、并行计算、报告与数据库五组工具箱；并通过 MATLAB MCP server 连接本机 MATLAB 运行代码。需要 MATLAB R2021a 及以上版本和 MathWorks 安装器装好的 matlab-mcp-server。"
+  }
+}

@@ -1,0 +1,36 @@
+This package contains two kinds of material under different terms.
+
+1. skills/ and skills.json
+
+   The skills are copied from the MATLAB Agentic Toolkit
+   (https://github.com/matlab/matlab-agentic-toolkit) and remain
+   Copyright 2026 The MathWorks, Inc. They are redistributed, with the small
+   changes listed in README.md, under The MathWorks licence reproduced in
+   UPSTREAM-LICENSE.md. Under that licence they, and any modifications or
+   derivatives of them, may be used solely in conjunction with MathWorks
+   products and service offerings.
+
+2. Everything else (index.js, cordis.patch.yml, package.json, locale/, icon.svg,
+   tools/, test.mjs, README.md and docs/)
+
+MIT License
+
+Copyright (c) 2026 Wenli Xu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

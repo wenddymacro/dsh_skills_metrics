@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MATLAB Agentic Toolkit",
+    "description": "55 skills from MathWorks' MATLAB Agentic Toolkit: all six MATLAB groups (core, app building, data import and analysis, external language interfaces, programming, software development) and five toolbox groups (computational finance, AI and statistics, math and optimization, parallel computing, reporting and database access), plus a live MATLAB through the MATLAB MCP server. Requires MATLAB R2021a or later and matlab-mcp-server from MathWorks' installer."
+  }
+}
