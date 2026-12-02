@@ -26,10 +26,10 @@
 对话框接受 npm 包名、GitHub 仓库地址或本地目录路径。本插件位于仓库的 `matlabagentic/` 子目录，地址里要写上提交号和子目录：
 
 ```text
-github:wenddymacro/dsh_skills_metrics#<提交号>&path:/matlabagentic
+github:wenddymacro/dsh_skills_metrics#83c463cb3187fa8ee69e14aa1a3c1587044486c2&path:/matlabagentic
 ```
 
-把 `<提交号>` 换成要安装的版本的提交号，最新的提交号见 [README](../README.md#安装)。截图时插件还没合并，所以下图里提交号的位置是占位符 `<提交号>`。
+上面是目前最新的版本 `83c463c`。要装别的版本，把 `#` 后面换成对应的提交号即可。截图时插件还没合并，所以下图里提交号的位置是占位符 `<提交号>`。
 
 ![填写安装地址](images/02-add-plugin.jpg)
 
